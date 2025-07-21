@@ -1,4 +1,4 @@
-* [How to use](https://github.com/michaeldcanady/servicenow-sdk-go/wiki/How-to-use)
+* [How to use](https://github.com/michaeldcanady/servicenow-sdk-go/wiki)
 * [Getting started](https://github.com/michaeldcanady/servicenow-sdk-go/wiki/Getting-Started)
 * [Architecture overview](https://github.com/michaeldcanady/servicenow-sdk-go/wiki/Architecture-Overview)
 * APIs
