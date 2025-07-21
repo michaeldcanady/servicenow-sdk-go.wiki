@@ -1,6 +1,7 @@
+# Overview
 The `Table API` provides endpoints that allow you to perform create, read, update, and delete (CRUD) operations on existing tables.
 
-## \[DELETE\] /now/table/{tableName}/{sys_id}
+# \[DELETE\] /now/table/{tableName}/{sys_id}
 
 Deletes the specified record from the specified table.
 
@@ -33,7 +34,7 @@ func main() {
 }
 ```
 
-## \[GET\] /now/table/{tableName}
+# \[GET\] /now/table/{tableName}
 
 Retrieves multiple records for the specified table.
 
@@ -66,7 +67,7 @@ func main() {
 }
 ```
 
-## \[GET\] /now/table/{tableName}/{sys_id}
+# \[GET\] /now/table/{tableName}/{sys_id}
 
 Retrieves the record identified by the specified sys_id from the specified table.
 
@@ -100,7 +101,7 @@ func main() {
 }
 ```
 
-## \[POST\] /now/table/{tableName}
+# \[POST\] /now/table/{tableName}
 
 Inserts one record in the specified table. Multiple record insertion is not supported by this method.
 
