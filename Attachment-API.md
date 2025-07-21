@@ -1,9 +1,9 @@
-# Attachment API
+# Overview
 
 The Attachment API provides endpoints that allow you to upload and query file attachments.
 You can upload or retrieve a single file with each request.
 
-## \[GET\] /now/attachment
+# \[GET\] /now/attachment
 
 Returns the metadata for multiple attachments.
 
@@ -36,7 +36,7 @@ func main() {
 }
 ```
 
-## \[POST\] /now/attachment/file
+# \[POST\] /now/attachment/file
 
 Upload file of any supported content type.
 
@@ -83,7 +83,7 @@ func main() {
 }
 ```
 
-## \[POST\] /now/attachment/upload
+# \[POST\] /now/attachment/upload
 
 Upload file of any supported content type.
 
@@ -110,7 +110,7 @@ func main() {
 }
 ```
 
-## \[GET\] /now/attachment/\<sys_id\>
+# \[GET\] /now/attachment/\<sys_id\>
 
 ```golang
 package main
@@ -133,7 +133,7 @@ func main() {
 }
 ```
 
-## \[DELETE\] /now/attachment/\<sys_id\>
+# \[DELETE\] /now/attachment/\<sys_id\>
 
 ### V1 client compatible
 
@@ -157,7 +157,7 @@ func main() {
 }
 ```
 
-## \[GET\] /now/attachment/\<sys_id\>/file
+# \[GET\] /now/attachment/\<sys_id\>/file
 
 ```golang
 package main
