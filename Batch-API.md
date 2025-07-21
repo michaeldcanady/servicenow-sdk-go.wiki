@@ -36,16 +36,17 @@ func batchRequests(excludeResponseHeaders bool, requests ...*abstractions.Reques
 }
 
 func main() {
-    ... # instantiate client
+    ... // instantiate client
 
     body := batchRequests(true, ...requests)
     
-    # build your request
+    // build your request
     response, err := client.Now().Batch().Post(context.Backgroud(), body)
     if err != nil {
         log.Fatal(err)
     }
-    # handle response
+
+    // handle response
     ...
 }
 ```
