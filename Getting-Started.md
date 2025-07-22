@@ -1,13 +1,40 @@
-# Installing package
+# 1. Installation
 
-get the latest:
+Install latest
+```Shell
+go get github.com/michaeldcanady/servicenow-sdk-go
+```
+or
 
-```bash
-go get github.com/michaeldcanady/servicenow-sdk-go@latest
+Install specific version
+```Shell
+go get github.com/michaeldcanady/servicenow-sdk-go@version
 ```
 
-get a specific version:
+# 2. Getting started
 
-```bash
-go get github.com/michaeldcanady/servicenow-sdk-go@<version>
+## 2.1 Create a credential
+
+```golang
+package main
+
+import (
+    "github.com/michaeldcanady/servicenow-sdk-go/credentials"
+    servicenowsdkgo "github.com/michaeldcanady/servicenow-sdk-go"
+)
+
+func main() {
+    // instantiates a basic authentication username/password credential but you can use any from the `credentials` submodule or implement your own!
+    cred := credentials.NewUsernamePasswordCredential("username", "password")
+    ...
 ```
+
+## 2.2 Create a Service-Now client
+
+```golang
+    ...
+    client := servicenowsdkgo.NewServiceNowClient(cred, "instance")
+    ...
+```
+
+# 3. Review API documentation
